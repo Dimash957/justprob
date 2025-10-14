@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bugsense.AI</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta name="theme-color" content="#000000" />
+</head>
+<body>
+  <!-- Decorative background layers -->
+  <div class="neural-background"></div>
+  <div class="geometric-shapes" aria-hidden="true">
+    <div class="shape"></div>
+    <div class="shape"></div>
+    <div class="shape"></div>
+    <div class="shape"></div>
+  </div>
+  <div class="neural-lines" aria-hidden="true">
+    <div class="neural-line"></div>
+    <div class="neural-line"></div>
+    <div class="neural-line"></div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <nav>
+      <a class="logo" href="#hero" aria-label="Bugsense.AI home">Bugsense.AI</a>
+
+      <div class="nav-links" role="navigation" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#contact">Contact</a>
+        <a href="#login">Log in</a>
+        <a href="#signup">Sign in</a>
+      </div>
+
+      <button class="mobile-menu-toggle" aria-controls="mobileNav" aria-expanded="false" aria-label="Open menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </nav>
+
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile">
+      <a href="#features">Features</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#contact">Contact</a>
+      <a href="#login">Log in</a>
+      <a href="#signup">Sign in</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <div class="hero-subtitle">AI-POWERED DEBUGGING</div>
+        <h1>Welcome to Bugsense.AI</h1>
+        <div class="hero-description">
+          <p>Ship faster with automated bug detection, root-cause analysis, and elegant fixes powered by modern AI.</p>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat glass">
+            <span class="hero-stat-number">10x</span>
+            <div class="hero-stat-label">Faster Fixes</div>
+          </div>
+          <div class="hero-stat glass">
+            <span class="hero-stat-number">-70%</span>
+            <div class="hero-stat-label">MTTR</div>
+          </div>
+          <div class="hero-stat glass">
+            <span class="hero-stat-number">24/7</span>
+            <div class="hero-stat-label">Coverage</div>
+          </div>
+        </div>
+
+        <div class="cta-buttons">
+          <a class="cta-button" href="#signup">Get Started</a>
+          <a class="cta-button secondary" href="#features">See Features</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="features">
+      <h2 class="section-title">Our Features</h2>
+      <div class="features-container">
+        <div class="diagonal-grid">
+          <div class="feature-row">
+            <div class="feature-content glass">
+              <div class="feature-icon">⚡</div>
+              <h3>Feature One</h3>
+              <p>Detailed description of feature one.</p>
+            </div>
+            <div class="feature-visual"></div>
+          </div>
+
+          <div class="feature-row">
+            <div class="feature-content glass">
+              <div class="feature-icon">🧠</div>
+              <h3>Feature Two</h3>
+              <p>Detailed description of feature two.</p>
+            </div>
+            <div class="feature-visual"></div>
+          </div>
+
+          <div class="feature-row">
+            <div class="feature-content glass">
+              <div class="feature-icon">🔒</div>
+              <h3>Feature Three</h3>
+              <p>Detailed description of feature three.</p>
+            </div>
+            <div class="feature-visual"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showcase (Hexagons) -->
+    <section class="showcase">
+      <h2 class="section-title">Capabilities</h2>
+      <div class="hexagon-container">
+        <div class="hexagon">
+          <div class="hexagon-inner">
+            <div class="hexagon-icon">🔍</div>
+            <h4>Observability</h4>
+            <p>Trace issues across services and environments.</p>
+          </div>
+        </div>
+        <div class="hexagon">
+          <div class="hexagon-inner">
+            <div class="hexagon-icon">🤖</div>
+            <h4>Autofix</h4>
+            <p>Generate safe, reviewable code edits.</p>
+          </div>
+        </div>
+        <div class="hexagon">
+          <div class="hexagon-inner">
+            <div class="hexagon-icon">📈</div>
+            <h4>Insights</h4>
+            <p>Continuous quality metrics and trends.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section id="timeline" class="timeline">
+      <h2 class="section-title">Project Timeline</h2>
+      <div class="timeline-container">
+        <div class="timeline-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-content">
+            <div class="timeline-year">Q1</div>
+            <h4>Alpha</h4>
+            <p>Private alpha with core observability and smart alerts.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-content">
+            <div class="timeline-year">Q2</div>
+            <h4>Beta</h4>
+            <p>Rollout autofix workflows and repository integrations.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-content">
+            <div class="timeline-year">Q3</div>
+            <h4>GA</h4>
+            <p>General availability with enterprise SSO and audit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <h2 class="section-title">Contact Us</h2>
+      <div class="contact-container">
+        <div class="contact-info glass-strong">
+          <h3>Let’s talk</h3>
+          <p>Questions or feedback? Reach out and we’ll get back soon.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="GitHub"></a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+        <div class="contact-form glass">
+          <form>
+            <div class="form-group">
+              <input type="text" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Your Email" required />
+            </div>
+            <div class="form-group">
+              <textarea placeholder="How can we help?" rows="5"></textarea>
+            </div>
+            <button class="submit-btn" type="submit">Submit</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Auth placeholders -->
+    <section id="login" class="glass" style="max-width: 900px; margin: 40px auto; padding: 40px 30px;">
+      <h2 style="margin-bottom: 10px;">Log In</h2>
+      <p>Login section content (placeholder).</p>
+    </section>
+
+    <section id="signup" class="glass" style="max-width: 900px; margin: 40px auto; padding: 40px 30px;">
+      <h2 style="margin-bottom: 10px;">Sign In</h2>
+      <p>Sign-in section content (placeholder).</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#contact">Contact</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+      <div class="footer-copyright">© 2025 Bugsense.AI. All rights reserved.</div>
+      <div class="footer-design">Design inspired by <a href="https://templatemo.com/tm-597-neural-glass" target="_blank" rel="noopener noreferrer">TemplateMo Neural Glass</a>.</div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
