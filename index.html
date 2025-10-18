@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatGPT-like Interface</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <button class="new-chat-btn">+ Новый чат</button>
+            <div class="chat-history">
+                <div class="chat-item active">Текущий разговор</div>
+            </div>
+            <div class="sidebar-footer">
+                <button class="price-list-btn">📋 Прайс-лист</button>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+            <!-- Header -->
+            <header class="chat-header">
+                <h1>ChatGPT-like Interface</h1>
+            </header>
+
+            <!-- Messages Area -->
+            <div class="messages-area" id="messagesArea">
+                <!-- Welcome message -->
+                <div class="message assistant-message">
+                    <div class="message-avatar">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="10" fill="#10a37f"/>
+                            <path d="M12 6v12M6 12h12" stroke="white" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="message-content">
+                        <p>Привет! Я здесь, чтобы помочь вам. Задайте мне вопрос или отправьте файл.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-container">
+                <div class="input-wrapper">
+                    <!-- URL Input (optional) -->
+                    <div class="url-input-container" id="urlInputContainer" style="display: none;">
+                        <input 
+                            type="url" 
+                            id="urlInput" 
+                            class="url-input" 
+                            placeholder="Введите URL ссылку..."
+                        >
+                        <button class="url-close-btn" id="urlCloseBtn">✕</button>
+                    </div>
+
+                    <!-- File Preview -->
+                    <div class="file-preview" id="filePreview" style="display: none;">
+                        <div class="file-info">
+                            <span class="file-icon">📄</span>
+                            <span class="file-name" id="fileName"></span>
+                        </div>
+                        <button class="file-remove-btn" id="fileRemoveBtn">✕</button>
+                    </div>
+
+                    <!-- Main Input -->
+                    <div class="main-input-row">
+                        <button class="attach-btn" id="attachBtn" title="Прикрепить файл">
+                            📎
+                        </button>
+                        <button class="url-btn" id="urlBtn" title="Добавить URL">
+                            🔗
+                        </button>
+                        <textarea 
+                            id="messageInput" 
+                            class="message-input" 
+                            placeholder="Напишите сообщение..." 
+                            rows="1"
+                        ></textarea>
+                        <button class="send-btn" id="sendBtn" title="Отправить">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M2 10l16-8-8 16-2-8-6-0z" fill="currentColor"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Hidden file input -->
+    <input type="file" id="fileInput" style="display: none;">
+
+    <script src="script.js"></script>
+</body>
+</html>
