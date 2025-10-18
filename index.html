@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatGPT-like Interface</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Заголовок -->
+        <header class="header">
+            <h1>AI Assistant</h1>
+            <button class="price-list-btn" id="priceListBtn">Прайс-лист</button>
+        </header>
+
+        <!-- Область чата -->
+        <main class="chat-container">
+            <div class="messages-area" id="messagesArea">
+                <!-- Приветственное сообщение -->
+                <div class="message assistant-message">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-content">
+                        <p>Привет! Я ваш AI-помощник. Как дела? Чем могу помочь?</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Панель ввода -->
+        <footer class="input-panel">
+            <!-- Поле для URL -->
+            <div class="url-input-container">
+                <input type="url" id="urlInput" placeholder="Вставьте ссылку (необязательно)" class="url-input">
+            </div>
+
+            <!-- Основная панель ввода сообщения -->
+            <div class="message-input-container">
+                <div class="input-wrapper">
+                    <!-- Кнопка загрузки файла -->
+                    <button class="file-upload-btn" id="fileUploadBtn" title="Загрузить файл">
+                        📎
+                    </button>
+                    
+                    <!-- Поле ввода текста -->
+                    <textarea 
+                        id="messageInput" 
+                        placeholder="Введите сообщение..." 
+                        class="message-input"
+                        rows="1"
+                    ></textarea>
+                    
+                    <!-- Кнопка отправки -->
+                    <button class="send-btn" id="sendBtn" title="Отправить сообщение">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M7 11L12 6L17 11M12 18V7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Скрытый input для файлов -->
+            <input type="file" id="fileInput" style="display: none;" multiple>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
